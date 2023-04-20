@@ -1,4 +1,4 @@
-### Projeto Final Programação Orientado à Objetos - Campo Minado
+# Projeto Final Programação Orientado à Objetos - Campo Minado
 
 ## 1 - Regras do jogo:
 
